@@ -1,0 +1,16 @@
+﻿# Python / env / IDE
+venv/
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+
+# 不要把大模型和原始数据推上 Git（如需可另行上传）
+models/
+data/
+docs/figures/
+submission/
+
+# log / temp
+*.log
+*.tmp
